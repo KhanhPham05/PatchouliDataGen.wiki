@@ -13,8 +13,6 @@ dependencies {
     // MINECRAFT DEPENDENCY HERE
 
     // Patchouli DataGen Lib Dependencies here
-    implementation fg.deobf('curse.maven:patchouli-datagen-<project_number>:<library_file_id>')
+    implementation fg.deobf('curse.maven:patchouli-datagen-ptd-lib-585667:3670846')
 }
 ```
-
-Note: <project_number> and <library_file_id> will be updated after lib is published
