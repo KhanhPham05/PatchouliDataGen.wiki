@@ -7,8 +7,7 @@ In order to use the library, you need to use `GatherDataEvent`
 ```java
 import [...]
 
-@Mob.EventBusSubscriber(modid = YOUR_MOD_ID, bus = Bus.MOD)
-
+@Mod.EventBusSubscriber(modid = YOUR_MOD_ID, bus = Bus.MOD)
 public class GatherData {
     public GatherData{}
 
