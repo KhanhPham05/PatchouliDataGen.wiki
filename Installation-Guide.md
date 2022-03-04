@@ -13,6 +13,10 @@ dependencies {
     // MINECRAFT DEPENDENCY HERE
 
     // Patchouli DataGen Lib Dependencies here
-    implementation fg.deobf('curse.maven:patchouli-datagen-ptd-lib-585667:3670846')
+    implementation fg.deobf('curse.maven:patchouli-datagen-ptd-lib-585667:${file_id}')
 }
 ```
+
+## How to get the file id ?
+
+The README.md in the source code mentioned this step
