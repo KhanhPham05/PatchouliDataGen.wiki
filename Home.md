@@ -3,6 +3,7 @@ Welcome to the PatchouliDataGen wiki!
 For installation guide, see: 
 
 For library using guide, see:
+[DataGenerator Guide](https://github.com/KhanhPham05/PatchouliDataGen/wiki/DataGenerator-Guide)
 
 For Book Components guide, see:
 
