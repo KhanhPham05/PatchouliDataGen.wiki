@@ -1,4 +1,6 @@
 __DO NOT PUT__ THOSE LINE __INSIDE__ `buildscript { ... }` BLOCK IN `build.gradle`
+
+## Repository
 ```gradle
 repository {
     maven {
@@ -7,6 +9,7 @@ repository {
 } 
 ```
 
+## Dependencies
 Then find the `dependencies` block underneath the `repository` block 
 ```gradle
 dependencies {
